@@ -17,7 +17,7 @@ Build one continuous multi-region network from Layer-2 switching to MPLS VPNv4, 
 
 * **Interactive CLI Sandbox:** [neoterixlabs.com](https://neoterixlabs.com/sandbox)
 * **Free Lab Archive (91 Phases):** [neoterixlabs.com](https://neoterixlabs.com/labs)
-* **Series 01 Master Workbook:** [neoterixlabs.com](https://neoterixlabs.com//store/workbook)
+* **Series 01 Master Workbook:** [neoterixlabs.com](https://neoterixlabs.com/store/workbook)
 * **Series 02 Carrier SP Workbook:** [neoterixlabs.com](https://neoterixlabs.com/store/series/series-02)
 * **All Editions & Bundles:** [neoterixlabs.com](https://neoterixlabs.com/store)
 
