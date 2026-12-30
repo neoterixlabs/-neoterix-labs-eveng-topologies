@@ -4,7 +4,7 @@
 
 Build one continuous multi-region network from Layer-2 switching to MPLS VPNv4, RSVP-TE Fast Reroute, Segment Routing, and Inter-AS Option C.
 
-> **Try Live in Browser:** Test real Cisco IOS verification outputs in our **[Interactive CLI Sandbox](https://neoterixlabs.com)**.
+> **Try Live in Browser:** Test real Cisco IOS verification outputs in our **[Interactive CLI Sandbox](https://neoterixlabs.com/sandbox)**.
 
 ## Free Empty EVE-NG Test Files
 
@@ -15,11 +15,11 @@ Build one continuous multi-region network from Layer-2 switching to MPLS VPNv4, 
 
 ## Workbooks, Kits & Live Resources
 
-* **Interactive CLI Sandbox:** [neoterixlabs.com](https://neoterixlabs.com)
-* **Free Lab Archive (91 Phases):** [neoterixlabs.com](https://neoterixlabs.com)
-* **Series 01 Master Workbook:** [neoterixlabs.com](https://neoterixlabs.com)
-* **Series 02 Carrier SP Workbook:** [neoterixlabs.com](https://neoterixlabs.com)
-* **All Editions & Bundles:** [neoterixlabs.com](https://neoterixlabs.com)
+* **Interactive CLI Sandbox:** [neoterixlabs.com](https://neoterixlabs.com/sandbox)
+* **Free Lab Archive (91 Phases):** [neoterixlabs.com](https://neoterixlabs.com/labs)
+* **Series 01 Master Workbook:** [neoterixlabs.com](https://neoterixlabs.com//store/workbook)
+* **Series 02 Carrier SP Workbook:** [neoterixlabs.com](https://neoterixlabs.com/store/series/series-02)
+* **All Editions & Bundles:** [neoterixlabs.com](https://neoterixlabs.com/store)
 
 **Author:** Alper Apaydin • [Neoterix Labs](https://neoterixlabs.com)
 
